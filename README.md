@@ -20,7 +20,7 @@ O ecossistema do projeto foi arquitetado para demonstrar na prática os pilares 
 ## Tecnologias Utilizadas
 
 * **Java 17** (ou superior)
-* **Spring Boot 3.x**
+* **Spring Boot 3**
 * **Spring Data JPA**
 * **H2 Database** (Banco de dados em memória)
 
