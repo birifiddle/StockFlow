@@ -6,7 +6,7 @@ Desenvolvido de forma individual como parte da Avaliação A3 da disciplina de *
 
 ---
 
-## 🚀 Conceitos de Sistemas Distribuídos Aplicados
+## Conceitos de Sistemas Distribuídos Aplicados
 
 O ecossistema do projeto foi arquitetado para demonstrar na prática os pilares fundamentais da disciplina estudados ao longo do semestre:
 
@@ -17,7 +17,7 @@ O ecossistema do projeto foi arquitetado para demonstrar na prática os pilares 
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * **Java 17** (ou superior)
 * **Spring Boot 3.x**
@@ -26,7 +26,7 @@ O ecossistema do projeto foi arquitetado para demonstrar na prática os pilares 
 
 ---
 
-## ⚙️ Como Executar o Projeto
+## Como Executar o Projeto
 
 1. Certifique-se de ter o Java instalado na sua máquina.
 2. Execute a classe principal do projeto (`GestaoEstoqueApplication.java`) através da sua IDE de preferência.
@@ -34,7 +34,7 @@ O ecossistema do projeto foi arquitetado para demonstrar na prática os pilares 
 
 ---
 
-## 🧪 Metodologia de Testes (PowerShell)
+## Metodologia de Testes (PowerShell)
 
 Para validar a integridade transacional do sistema sem dependência de softwares de terceiros, os testes foram conduzidos diretamente via **Windows PowerShell** utilizando o comando `Invoke-RestMethod`.
 
